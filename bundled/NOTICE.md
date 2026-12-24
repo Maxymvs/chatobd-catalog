@@ -6,7 +6,7 @@ Vehicle signal definitions adapted from the OBDb (https://github.com/OBDb), by O
 
 ## Changes
 
-Filtered to the engine and transmission commands recorded by OBDb for the selected model years (two cars, one model year each) and converted to ChatOBD's catalog format.
+Filtered to the engine and transmission commands recorded by OBDb for the selected model years (two cars, one model year each) and converted to ChatOBD's catalog format. Readings that can't be true for the car are left out.
 
 ## Sources
 

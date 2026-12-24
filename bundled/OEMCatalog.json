@@ -1134,28 +1134,6 @@
      ]
     },
     {
-     "did": "1150",
-     "fcm1": false,
-     "freq": 1,
-     "id": "7E0.7E8.221150",
-     "module": "engine",
-     "replyLengths": [
-      2
-     ],
-     "signals": [
-      {
-       "fmt": {
-        "len": 16,
-        "max": 65535,
-        "unit": "scalar"
-       },
-       "id": "TIGUAN_MISFIRES_C3_ECM",
-       "name": "Misfires, cylinder 3",
-       "path": "Engine"
-      }
-     ]
-    },
-    {
      "did": "115B",
      "fcm1": false,
      "freq": 1,
@@ -2501,32 +2479,6 @@
      ]
     },
     {
-     "did": "1290",
-     "fcm1": true,
-     "freq": 5,
-     "id": "7E0.7E8.221290|fc=1,c=17",
-     "module": "engine",
-     "replyLengths": [
-      2
-     ],
-     "signals": [
-      {
-       "fmt": {
-        "add": -273.15,
-        "div": 10000,
-        "len": 16,
-        "max": 1262.793,
-        "min": -273.15,
-        "mul": 234.37,
-        "unit": "celsius"
-       },
-       "id": "TIGUAN_OXYGEN_SNS_1_BANK_1_CERAMIC_T",
-       "name": "Oxygen sensor 1 bank 1 ceramic temperature",
-       "path": "Engine"
-      }
-     ]
-    },
-    {
      "did": "1291",
      "fcm1": true,
      "freq": 5,
@@ -3360,32 +3312,6 @@
        },
        "id": "TIGUAN_IAT_RAW",
        "name": "Intake air temperature raw value",
-       "path": "Engine"
-      }
-     ]
-    },
-    {
-     "did": "15C1",
-     "fcm1": false,
-     "freq": 5,
-     "id": "7E0.7E8.2215C1",
-     "module": "engine",
-     "replyLengths": [
-      2
-     ],
-     "signals": [
-      {
-       "fmt": {
-        "add": -48,
-        "div": 4,
-        "len": 8,
-        "max": 143.25,
-        "min": -48,
-        "mul": 3,
-        "unit": "celsius"
-       },
-       "id": "TIGUAN_IAT_BEFORE_THROTTLE",
-       "name": "Intake air temperature before throttle valve, raw value",
        "path": "Engine"
       }
      ]
@@ -8543,30 +8469,6 @@
      ]
     },
     {
-     "did": "380F",
-     "fcm1": false,
-     "freq": 0.25,
-     "id": "7E1.7E9.22380F",
-     "module": "transmission",
-     "replyLengths": [
-      2
-     ],
-     "signals": [
-      {
-       "fmt": {
-        "len": 16,
-        "max": 32767,
-        "min": -32768,
-        "sign": true,
-        "unit": "rpm"
-       },
-       "id": "TIGUAN_MQB_OUTPUT_SHAFT_2",
-       "name": "Output shaft 2",
-       "path": "Transmission"
-      }
-     ]
-    },
-    {
      "did": "3816",
      "fcm1": false,
      "freq": 0.25,
@@ -9659,28 +9561,6 @@
      ]
     },
     {
-     "did": "7064",
-     "fcm1": false,
-     "freq": 0.25,
-     "id": "7E1.7E9.227064",
-     "module": "transmission",
-     "replyLengths": [
-      2
-     ],
-     "signals": [
-      {
-       "fmt": {
-        "len": 16,
-        "max": 65535,
-        "unit": "newtonMeters"
-       },
-       "id": "TIGUAN_MQB_TCM_ENG_TORQUE",
-       "name": "Engine torque",
-       "path": "Engine"
-      }
-     ]
-    },
-    {
      "did": "7078",
      "fcm1": false,
      "freq": 0.25,
@@ -10102,29 +9982,6 @@
        "id": "X3_INT_CAM_TIM_TGT_ANG",
        "name": "Intake camshaft timing target angle",
        "path": "Engine"
-      }
-     ]
-    },
-    {
-     "did": "4506",
-     "fcm1": true,
-     "freq": 1,
-     "id": "6F1.612.224506|e=12,fc=1,f=2011-",
-     "module": "engine",
-     "replyLengths": [
-      2
-     ],
-     "signals": [
-      {
-       "fmt": {
-        "len": 8,
-        "max": 200,
-        "unit": "celsius"
-       },
-       "id": "X3_OIL_TEMP",
-       "name": "Engine oil temperature",
-       "path": "Engine",
-       "suggestedMetric": "engineOilTemperature"
       }
      ]
     },
